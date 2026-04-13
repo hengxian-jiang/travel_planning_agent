@@ -1,0 +1,374 @@
+{
+  "cities": {
+    "tokyo": [
+      {
+        "name": "Senso-ji Temple",
+        "category": "culture",
+        "description": "Tokyo's oldest and most significant Buddhist temple in Asakusa, with iconic Nakamise shopping street.",
+        "rating": 4.7,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.0,
+        "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+        "opening_hours": "24 hours (main hall 6:00-17:00)"
+      },
+      {
+        "name": "Shibuya Crossing & District",
+        "category": "sightseeing",
+        "description": "The world's busiest pedestrian crossing and vibrant shopping/entertainment hub.",
+        "rating": 4.5,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.5,
+        "address": "Shibuya, Tokyo",
+        "opening_hours": "Always open"
+      },
+      {
+        "name": "teamLab Borderless",
+        "category": "culture",
+        "description": "Immersive digital art museum with borderless, ever-changing art installations.",
+        "rating": 4.8,
+        "estimated_cost": 32.0,
+        "duration_hours": 3.0,
+        "address": "Azabudai Hills, Minato-ku, Tokyo",
+        "opening_hours": "10:00-22:00 (Tue closed)"
+      },
+      {
+        "name": "Tsukiji Outer Market",
+        "category": "food",
+        "description": "World-famous fish market with fresh sushi, sashimi, and street food stalls.",
+        "rating": 4.6,
+        "estimated_cost": 25.0,
+        "duration_hours": 2.0,
+        "address": "4-16-2 Tsukiji, Chuo-ku, Tokyo",
+        "opening_hours": "05:00-14:00 (some stalls close earlier)"
+      },
+      {
+        "name": "Shinjuku Gyoen National Garden",
+        "category": "sightseeing",
+        "description": "Sprawling garden blending Japanese, French, and English landscaping styles.",
+        "rating": 4.6,
+        "estimated_cost": 5.0,
+        "duration_hours": 2.0,
+        "address": "11 Naito-machi, Shinjuku-ku, Tokyo",
+        "opening_hours": "09:00-16:00 (closed Mon)"
+      },
+      {
+        "name": "Akihabara Electric Town",
+        "category": "shopping",
+        "description": "Global hub for electronics, anime, manga, and gaming culture.",
+        "rating": 4.4,
+        "estimated_cost": 30.0,
+        "duration_hours": 3.0,
+        "address": "Akihabara, Chiyoda-ku, Tokyo",
+        "opening_hours": "10:00-20:00"
+      },
+      {
+        "name": "Izakaya Hopping in Shinjuku Golden Gai",
+        "category": "nightlife",
+        "description": "Maze of tiny vintage bars, each with unique themes — authentic Tokyo nightlife.",
+        "rating": 4.5,
+        "estimated_cost": 40.0,
+        "duration_hours": 3.0,
+        "address": "Kabukicho, Shinjuku-ku, Tokyo",
+        "opening_hours": "18:00-03:00"
+      },
+      {
+        "name": "Mount Takao Day Hike",
+        "category": "adventure",
+        "description": "Scenic hiking trails on Mount Takao with stunning views and an ancient temple at the summit.",
+        "rating": 4.6,
+        "estimated_cost": 10.0,
+        "duration_hours": 5.0,
+        "address": "Takao, Hachioji, Tokyo",
+        "opening_hours": "Dawn to dusk"
+      }
+    ],
+    "paris": [
+      {
+        "name": "Eiffel Tower",
+        "category": "sightseeing",
+        "description": "Iconic iron lattice tower on the Champ de Mars, symbol of Paris. Visit day or night.",
+        "rating": 4.7,
+        "estimated_cost": 28.0,
+        "duration_hours": 2.5,
+        "address": "Champ de Mars, 5 Avenue Anatole France, Paris",
+        "opening_hours": "09:00-00:45 (daily)"
+      },
+      {
+        "name": "Louvre Museum",
+        "category": "culture",
+        "description": "World's largest art museum, home to the Mona Lisa and Venus de Milo.",
+        "rating": 4.8,
+        "estimated_cost": 22.0,
+        "duration_hours": 4.0,
+        "address": "Rue de Rivoli, 75001 Paris",
+        "opening_hours": "09:00-18:00 (closed Tue)"
+      },
+      {
+        "name": "Montmartre & Sacré-Coeur",
+        "category": "sightseeing",
+        "description": "Bohemian hilltop neighborhood with artists, cafés, and stunning basilica.",
+        "rating": 4.6,
+        "estimated_cost": 5.0,
+        "duration_hours": 3.0,
+        "address": "18th arrondissement, Paris",
+        "opening_hours": "Always open (Sacré-Coeur: 06:00-22:30)"
+      },
+      {
+        "name": "Le Marais Food Tour",
+        "category": "food",
+        "description": "Self-guided food tour through Le Marais: falafel, crepes, pastries, and wine.",
+        "rating": 4.7,
+        "estimated_cost": 35.0,
+        "duration_hours": 3.0,
+        "address": "Le Marais, 4th arrondissement, Paris",
+        "opening_hours": "11:00-20:00"
+      },
+      {
+        "name": "Palace of Versailles",
+        "category": "culture",
+        "description": "Opulent royal palace with Hall of Mirrors and spectacular French gardens.",
+        "rating": 4.8,
+        "estimated_cost": 20.0,
+        "duration_hours": 6.0,
+        "address": "Place d'Armes, Versailles",
+        "opening_hours": "09:00-18:30 (closed Mon)"
+      },
+      {
+        "name": "Seine River Cruise",
+        "category": "sightseeing",
+        "description": "Bateaux Mouches cruise past Notre-Dame, Eiffel Tower, and Louvre.",
+        "rating": 4.5,
+        "estimated_cost": 17.0,
+        "duration_hours": 1.5,
+        "address": "Port de la Conférence, Paris",
+        "opening_hours": "10:00-22:30 (cruises every 30-45 min)"
+      },
+      {
+        "name": "Paris Bar Crawl - Saint-Germain",
+        "category": "nightlife",
+        "description": "Explore legendary jazz bars and cocktail lounges in Saint-Germain-des-Prés.",
+        "rating": 4.4,
+        "estimated_cost": 50.0,
+        "duration_hours": 4.0,
+        "address": "Saint-Germain-des-Prés, Paris",
+        "opening_hours": "20:00-03:00"
+      }
+    ],
+    "los angeles": [
+      {
+        "name": "Griffith Observatory",
+        "category": "sightseeing",
+        "description": "Art Deco observatory with free entry, stunning LA skyline and Hollywood Sign views.",
+        "rating": 4.7,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.5,
+        "address": "2800 E Observatory Rd, Los Angeles, CA",
+        "opening_hours": "Tue-Fri 12:00-22:00, Sat-Sun 10:00-22:00"
+      },
+      {
+        "name": "The Getty Center",
+        "category": "culture",
+        "description": "World-class art museum with Impressionist paintings and panoramic LA views.",
+        "rating": 4.8,
+        "estimated_cost": 0.0,
+        "duration_hours": 3.0,
+        "address": "1200 Getty Center Dr, Los Angeles, CA",
+        "opening_hours": "Tue-Fri 10:00-17:30, Sat 10:00-20:00 (closed Mon)"
+      },
+      {
+        "name": "Santa Monica Beach & Pier",
+        "category": "adventure",
+        "description": "Iconic Pacific Ocean beach with an amusement park pier, shops, and boardwalk.",
+        "rating": 4.6,
+        "estimated_cost": 10.0,
+        "duration_hours": 3.0,
+        "address": "200 Santa Monica Pier, Santa Monica, CA",
+        "opening_hours": "Always open"
+      },
+      {
+        "name": "Grand Central Market",
+        "category": "food",
+        "description": "Historic downtown food hall with diverse cuisines, from tacos to sushi to artisan coffee.",
+        "rating": 4.5,
+        "estimated_cost": 20.0,
+        "duration_hours": 2.0,
+        "address": "317 S Broadway, Los Angeles, CA",
+        "opening_hours": "08:00-22:00 (daily)"
+      },
+      {
+        "name": "Hollywood Walk of Fame",
+        "category": "sightseeing",
+        "description": "Star-studded sidewalk on Hollywood Blvd with over 2,700 celebrity stars.",
+        "rating": 4.3,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.0,
+        "address": "Hollywood Blvd & Vine St, Hollywood, CA",
+        "opening_hours": "Always open"
+      },
+      {
+        "name": "Rodeo Drive Shopping",
+        "category": "shopping",
+        "description": "World-famous luxury shopping street in Beverly Hills — iconic window-shopping even on a budget.",
+        "rating": 4.4,
+        "estimated_cost": 50.0,
+        "duration_hours": 2.0,
+        "address": "Rodeo Drive, Beverly Hills, CA",
+        "opening_hours": "10:00-20:00"
+      },
+      {
+        "name": "The Rooftop at The Standard",
+        "category": "nightlife",
+        "description": "Trendy rooftop bar in Downtown LA with city views, pool, and vibrant nightlife scene.",
+        "rating": 4.4,
+        "estimated_cost": 60.0,
+        "duration_hours": 3.0,
+        "address": "550 S Flower St, Los Angeles, CA",
+        "opening_hours": "Thu-Sat 19:00-02:00"
+      }
+    ],
+    "bali": [
+      {
+        "name": "Tanah Lot Temple",
+        "category": "culture",
+        "description": "Ancient Hindu sea temple perched on a rocky outcrop, spectacular at sunset.",
+        "rating": 4.7,
+        "estimated_cost": 5.0,
+        "duration_hours": 2.0,
+        "address": "Beraban, Kediri, Tabanan, Bali",
+        "opening_hours": "07:00-19:00 (daily)"
+      },
+      {
+        "name": "Tegalalang Rice Terraces",
+        "category": "sightseeing",
+        "description": "UNESCO-listed emerald green rice terraces carved into hillside near Ubud.",
+        "rating": 4.6,
+        "estimated_cost": 3.0,
+        "duration_hours": 2.0,
+        "address": "Tegalalang, Gianyar, Bali",
+        "opening_hours": "08:00-18:00 (daily)"
+      },
+      {
+        "name": "Ubud Monkey Forest",
+        "category": "adventure",
+        "description": "Sacred nature reserve home to 700+ Balinese long-tailed macaques and ancient temples.",
+        "rating": 4.5,
+        "estimated_cost": 5.0,
+        "duration_hours": 1.5,
+        "address": "Jl. Monkey Forest, Ubud, Bali",
+        "opening_hours": "09:00-18:00 (daily)"
+      },
+      {
+        "name": "Seminyak Beach Sunset",
+        "category": "sightseeing",
+        "description": "Famous for dramatic sunsets; line of beach clubs and surf spots along the coastline.",
+        "rating": 4.6,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.0,
+        "address": "Seminyak Beach, Bali",
+        "opening_hours": "Always open"
+      },
+      {
+        "name": "Balinese Cooking Class",
+        "category": "food",
+        "description": "Hands-on class learning to make nasi goreng, satay, and traditional Balinese dishes.",
+        "rating": 4.8,
+        "estimated_cost": 35.0,
+        "duration_hours": 4.0,
+        "address": "Various locations in Ubud, Bali",
+        "opening_hours": "08:00-13:00 (morning sessions)"
+      },
+      {
+        "name": "Mount Batur Sunrise Trek",
+        "category": "adventure",
+        "description": "Pre-dawn hike up active volcano for spectacular sunrise views over the crater lake.",
+        "rating": 4.8,
+        "estimated_cost": 50.0,
+        "duration_hours": 6.0,
+        "address": "Kintamani, Bangli, Bali",
+        "opening_hours": "Depart 02:00-03:00 AM"
+      },
+      {
+        "name": "Potato Head Beach Club",
+        "category": "nightlife",
+        "description": "Award-winning beach club with infinity pool, world-class DJs, and sunset cocktails.",
+        "rating": 4.5,
+        "estimated_cost": 70.0,
+        "duration_hours": 4.0,
+        "address": "Jl. Petitenget 51B, Seminyak, Bali",
+        "opening_hours": "11:00-02:00 (daily)"
+      }
+    ],
+    "istanbul": [
+      {
+        "name": "Hagia Sophia",
+        "category": "culture",
+        "description": "Magnificent 6th-century Byzantine cathedral turned mosque, a UNESCO World Heritage Site.",
+        "rating": 4.9,
+        "estimated_cost": 0.0,
+        "duration_hours": 2.0,
+        "address": "Sultan Ahmet, Ayasofya Meydanı 1, Istanbul",
+        "opening_hours": "09:00-17:00 (closed during prayer times)"
+      },
+      {
+        "name": "Grand Bazaar",
+        "category": "shopping",
+        "description": "One of the world's oldest and largest covered markets with 4,000+ shops.",
+        "rating": 4.6,
+        "estimated_cost": 40.0,
+        "duration_hours": 3.0,
+        "address": "Beyazıt, Kalpakçılar Cd., Istanbul",
+        "opening_hours": "09:00-19:00 (closed Sun)"
+      },
+      {
+        "name": "Bosphorus Cruise",
+        "category": "sightseeing",
+        "description": "Scenic boat cruise through the strait linking Europe and Asia with palace and mosque views.",
+        "rating": 4.7,
+        "estimated_cost": 15.0,
+        "duration_hours": 2.5,
+        "address": "Eminönü Pier, Istanbul",
+        "opening_hours": "10:00-17:00 (multiple departures)"
+      },
+      {
+        "name": "Spice Bazaar & Turkish Food Tour",
+        "category": "food",
+        "description": "Explore the Egyptian Bazaar's spices, Turkish delight, baklava, and street food.",
+        "rating": 4.7,
+        "estimated_cost": 25.0,
+        "duration_hours": 2.5,
+        "address": "Eminönü, Mısır Çarşısı, Istanbul",
+        "opening_hours": "08:00-19:30 (Mon-Sat), 09:30-18:00 (Sun)"
+      },
+      {
+        "name": "Topkapi Palace",
+        "category": "culture",
+        "description": "Opulent Ottoman imperial palace with priceless treasures, harem, and Bosphorus views.",
+        "rating": 4.7,
+        "estimated_cost": 18.0,
+        "duration_hours": 3.0,
+        "address": "Cankurtaran, 34122 Fatih, Istanbul",
+        "opening_hours": "09:00-18:45 (closed Tue)"
+      },
+      {
+        "name": "Rooftop Bars in Beyoglu",
+        "category": "nightlife",
+        "description": "Vibrant rooftop bar scene in Beyoglu with views of the Bosphorus and Golden Horn.",
+        "rating": 4.5,
+        "estimated_cost": 45.0,
+        "duration_hours": 3.0,
+        "address": "Beyoglu, Istanbul",
+        "opening_hours": "18:00-02:00"
+      },
+      {
+        "name": "Turkish Bath (Hamam) Experience",
+        "category": "culture",
+        "description": "Traditional Ottoman hammam ritual: steam, exfoliation, and full-body massage.",
+        "rating": 4.6,
+        "estimated_cost": 40.0,
+        "duration_hours": 2.0,
+        "address": "Cemberlitas Hammam, Istanbul",
+        "opening_hours": "06:00-24:00 (daily)"
+      }
+    ]
+  }
+}

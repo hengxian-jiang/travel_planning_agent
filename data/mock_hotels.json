@@ -1,0 +1,264 @@
+{
+  "cities": {
+    "tokyo": [
+      {
+        "name": "Park Hyatt Tokyo",
+        "stars": 5,
+        "price_per_night": 520.0,
+        "currency": "USD",
+        "address": "3-7-1-2 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+        "rating": 4.8,
+        "amenities": ["Pool", "Spa", "Gym", "Restaurant", "Bar", "Concierge", "Free WiFi"],
+        "booking_url": "https://example.com/park-hyatt-tokyo"
+      },
+      {
+        "name": "Cerulean Tower Tokyu Hotel",
+        "stars": 5,
+        "price_per_night": 380.0,
+        "currency": "USD",
+        "address": "26-1 Sakuragaoka-cho, Shibuya-ku, Tokyo",
+        "rating": 4.6,
+        "amenities": ["Gym", "Restaurant", "Bar", "Concierge", "Free WiFi", "City Views"],
+        "booking_url": "https://example.com/cerulean-tower"
+      },
+      {
+        "name": "Shinjuku Granbell Hotel",
+        "stars": 4,
+        "price_per_night": 180.0,
+        "currency": "USD",
+        "address": "2-14-5 Kabukicho, Shinjuku-ku, Tokyo",
+        "rating": 4.3,
+        "amenities": ["Restaurant", "Bar", "Free WiFi", "24hr Front Desk"],
+        "booking_url": "https://example.com/granbell-shinjuku"
+      },
+      {
+        "name": "Sotetsu Fresa Inn Shinjuku",
+        "stars": 3,
+        "price_per_night": 95.0,
+        "currency": "USD",
+        "address": "2-11-7 Shinjuku, Shinjuku-ku, Tokyo",
+        "rating": 4.1,
+        "amenities": ["Free WiFi", "24hr Front Desk", "Laundry"],
+        "booking_url": "https://example.com/sotetsu-shinjuku"
+      },
+      {
+        "name": "Khaosan Tokyo Kabuki Hostel",
+        "stars": 2,
+        "price_per_night": 45.0,
+        "currency": "USD",
+        "address": "2-16-2 Asakusa, Taito-ku, Tokyo",
+        "rating": 4.0,
+        "amenities": ["Free WiFi", "Shared Kitchen", "Lounge", "Luggage Storage"],
+        "booking_url": "https://example.com/khaosan-tokyo"
+      }
+    ],
+    "paris": [
+      {
+        "name": "Hotel Le Meurice",
+        "stars": 5,
+        "price_per_night": 850.0,
+        "currency": "EUR",
+        "address": "228 Rue de Rivoli, 75001 Paris",
+        "rating": 4.9,
+        "amenities": ["Spa", "Fine Dining", "Bar", "Concierge", "Free WiFi", "Tuileries Garden View"],
+        "booking_url": "https://example.com/le-meurice"
+      },
+      {
+        "name": "Hotel Fabric",
+        "stars": 4,
+        "price_per_night": 220.0,
+        "currency": "EUR",
+        "address": "31 Rue de la Folie Méricourt, 75011 Paris",
+        "rating": 4.5,
+        "amenities": ["Bar", "Free WiFi", "Concierge", "Luggage Storage"],
+        "booking_url": "https://example.com/hotel-fabric"
+      },
+      {
+        "name": "Hotel des Arts Montmartre",
+        "stars": 3,
+        "price_per_night": 120.0,
+        "currency": "EUR",
+        "address": "5 Rue Tholozé, 75018 Paris",
+        "rating": 4.2,
+        "amenities": ["Free WiFi", "24hr Front Desk", "Terrace"],
+        "booking_url": "https://example.com/arts-montmartre"
+      },
+      {
+        "name": "Generator Paris",
+        "stars": 2,
+        "price_per_night": 60.0,
+        "currency": "EUR",
+        "address": "9-11 Place du Colonel Fabien, 75010 Paris",
+        "rating": 4.0,
+        "amenities": ["Free WiFi", "Bar", "Lounge", "24hr Reception"],
+        "booking_url": "https://example.com/generator-paris"
+      },
+      {
+        "name": "Hotel de la Bourdonnais",
+        "stars": 4,
+        "price_per_night": 195.0,
+        "currency": "EUR",
+        "address": "111 Avenue de la Bourdonnais, 75007 Paris",
+        "rating": 4.4,
+        "amenities": ["Restaurant", "Bar", "Free WiFi", "Eiffel Tower Nearby"],
+        "booking_url": "https://example.com/bourdonnais"
+      }
+    ],
+    "los angeles": [
+      {
+        "name": "The Beverly Hills Hotel",
+        "stars": 5,
+        "price_per_night": 750.0,
+        "currency": "USD",
+        "address": "9641 Sunset Blvd, Beverly Hills, CA",
+        "rating": 4.8,
+        "amenities": ["Pool", "Spa", "Tennis Court", "Restaurant", "Bar", "Free WiFi"],
+        "booking_url": "https://example.com/beverly-hills-hotel"
+      },
+      {
+        "name": "Hotel Figueroa",
+        "stars": 4,
+        "price_per_night": 230.0,
+        "currency": "USD",
+        "address": "939 S Figueroa St, Los Angeles, CA",
+        "rating": 4.3,
+        "amenities": ["Pool", "Bar", "Restaurant", "Free WiFi", "Gym"],
+        "booking_url": "https://example.com/hotel-figueroa"
+      },
+      {
+        "name": "Freehand Los Angeles",
+        "stars": 3,
+        "price_per_night": 140.0,
+        "currency": "USD",
+        "address": "416 W 8th St, Los Angeles, CA",
+        "rating": 4.2,
+        "amenities": ["Pool", "Bar", "Free WiFi", "Lounge"],
+        "booking_url": "https://example.com/freehand-la"
+      },
+      {
+        "name": "HI Los Angeles Hostel",
+        "stars": 2,
+        "price_per_night": 50.0,
+        "currency": "USD",
+        "address": "1436 2nd St, Santa Monica, CA",
+        "rating": 4.0,
+        "amenities": ["Free WiFi", "Shared Kitchen", "Lounge", "Beach Nearby"],
+        "booking_url": "https://example.com/hi-la"
+      },
+      {
+        "name": "The Westin Bonaventure",
+        "stars": 4,
+        "price_per_night": 285.0,
+        "currency": "USD",
+        "address": "404 S Figueroa St, Los Angeles, CA",
+        "rating": 4.4,
+        "amenities": ["Pool", "Spa", "Gym", "Restaurant", "Bar", "Free WiFi", "City Views"],
+        "booking_url": "https://example.com/westin-bonaventure"
+      }
+    ],
+    "bali": [
+      {
+        "name": "Four Seasons Resort Bali at Sayan",
+        "stars": 5,
+        "price_per_night": 680.0,
+        "currency": "USD",
+        "address": "Sayan, Ubud, Bali",
+        "rating": 4.9,
+        "amenities": ["Infinity Pool", "Spa", "Yoga", "Restaurant", "River Views", "Free WiFi"],
+        "booking_url": "https://example.com/four-seasons-sayan"
+      },
+      {
+        "name": "Alaya Resort Ubud",
+        "stars": 4,
+        "price_per_night": 180.0,
+        "currency": "USD",
+        "address": "Jl. Hanoman, Ubud, Bali",
+        "rating": 4.6,
+        "amenities": ["Pool", "Spa", "Restaurant", "Free WiFi", "Rice Field Views"],
+        "booking_url": "https://example.com/alaya-ubud"
+      },
+      {
+        "name": "Seminyak Beach Resort",
+        "stars": 4,
+        "price_per_night": 150.0,
+        "currency": "USD",
+        "address": "Jl. Kayu Aya, Seminyak, Bali",
+        "rating": 4.3,
+        "amenities": ["Beachfront", "Pool", "Bar", "Restaurant", "Free WiFi"],
+        "booking_url": "https://example.com/seminyak-beach"
+      },
+      {
+        "name": "Guesthouse Dewi Sri",
+        "stars": 2,
+        "price_per_night": 35.0,
+        "currency": "USD",
+        "address": "Jl. Raya Ubud, Ubud, Bali",
+        "rating": 4.1,
+        "amenities": ["Pool", "Free WiFi", "Breakfast Included", "Garden"],
+        "booking_url": "https://example.com/dewi-sri"
+      },
+      {
+        "name": "The Layar Private Villas",
+        "stars": 5,
+        "price_per_night": 420.0,
+        "currency": "USD",
+        "address": "Jl. Drupadi, Seminyak, Bali",
+        "rating": 4.8,
+        "amenities": ["Private Pool", "Butler Service", "Spa", "Free WiFi", "Chef Available"],
+        "booking_url": "https://example.com/the-layar"
+      }
+    ],
+    "istanbul": [
+      {
+        "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+        "stars": 5,
+        "price_per_night": 580.0,
+        "currency": "USD",
+        "address": "Tevkifhane Sokak No.1, Sultanahmet, Istanbul",
+        "rating": 4.9,
+        "amenities": ["Spa", "Restaurant", "Bar", "Concierge", "Free WiFi", "Hagia Sophia Views"],
+        "booking_url": "https://example.com/four-seasons-sultanahmet"
+      },
+      {
+        "name": "The Marmara Taksim",
+        "stars": 5,
+        "price_per_night": 280.0,
+        "currency": "USD",
+        "address": "Taksim Square, Istanbul",
+        "rating": 4.5,
+        "amenities": ["Pool", "Spa", "Gym", "Restaurant", "Bar", "Free WiFi", "Bosphorus Views"],
+        "booking_url": "https://example.com/marmara-taksim"
+      },
+      {
+        "name": "Witt Istanbul Hotel",
+        "stars": 4,
+        "price_per_night": 195.0,
+        "currency": "USD",
+        "address": "Defterdar Yokusu 26, Cihangir, Istanbul",
+        "rating": 4.6,
+        "amenities": ["Restaurant", "Bar", "Free WiFi", "Bosphorus Views", "Terrace"],
+        "booking_url": "https://example.com/witt-istanbul"
+      },
+      {
+        "name": "Istanbul Hostel",
+        "stars": 2,
+        "price_per_night": 25.0,
+        "currency": "USD",
+        "address": "Adliye Sokak 21, Sultanahmet, Istanbul",
+        "rating": 4.0,
+        "amenities": ["Free WiFi", "Rooftop Terrace", "Shared Kitchen", "Blue Mosque Views"],
+        "booking_url": "https://example.com/istanbul-hostel"
+      },
+      {
+        "name": "Pera Palace Hotel",
+        "stars": 5,
+        "price_per_night": 320.0,
+        "currency": "USD",
+        "address": "Mesrutiyet Caddesi 52, Beyoglu, Istanbul",
+        "rating": 4.7,
+        "amenities": ["Restaurant", "Bar", "Spa", "Free WiFi", "Historic Building", "Concierge"],
+        "booking_url": "https://example.com/pera-palace"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# Environment — never commit real API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Generated reports
+travel_report_*.md
+travel_report_*.pdf
+
+# macOS
+.DS_Store
